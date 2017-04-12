@@ -1,0 +1,1 @@
+The game follows you the player on a quest for revenge. You will meet several people make friends and make enemys. Jeffery (the first character you meet) travels with you through the prologue but dies in the first chapter. [Unfinished]
